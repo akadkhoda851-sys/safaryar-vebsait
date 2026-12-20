@@ -1,0 +1,8 @@
+{
+  "name": "safaryar",
+  "version": "203.0.0",
+  "private": true,
+  "description": "Safaryar travel assistant - static app + secure support-bot proxy",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server/support-bot-proxy.js" }
+}
