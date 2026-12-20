@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /server/
+Sitemap: https://safaryar-vebsait.onrender.com/sitemap.xml
